@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Taste of Happiness ✨</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+        }
+    }
+    </script>
+</head>
+
+<body>
+
+    <!-- MAGICAL WELCOME SCREEN -->
+    <section id="welcome-screen">
+
+        <div class="welcome-sky">
+
+            <div class="floating-decorations" aria-hidden="true">
+                <span>♡</span>
+                <span>🍓</span>
+                <span>✿</span>
+                <span>🍰</span>
+                <span>♥</span>
+                <span>🧁</span>
+                <span>✧</span>
+                <span>🍒</span>
+                <span>♡</span>
+                <span>🍪</span>
+                <span>🌷</span>
+                <span>♥</span>
+            </div>
+
+            <span class="star star1">✦</span>
+            <span class="star star2">✧</span>
+            <span class="star star3">✦</span>
+            <span class="star star4">✧</span>
+            <span class="star star5">✦</span>
+
+            <span class="sparkle sparkle1">·</span>
+            <span class="sparkle sparkle2">✧</span>
+            <span class="sparkle sparkle3">·</span>
+
+        </div>
+
+        <div class="welcome-content">
+
+            <p class="little-label">A SMALL GIFT FOR YOU</p>
+
+            <div class="storybook">
+                <div class="book-glow"></div>
+
+                <div class="book">
+                    <div class="book-cover">
+                        <div class="book-border">
+                            <span class="book-flower">✿</span>
+                            <span class="book-title">
+                                A Little Taste<br>of Happiness
+                            </span>
+                            <span class="book-subtitle">
+                                A magical food adventure
+                            </span>
+                            <span class="book-decoration">✧ ❀ ✧</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h1 class="welcome-title">
+                A Little Taste<br>
+                <span>of Happiness</span>
+            </h1>
+
+            <p class="welcome-description">
+                Somewhere between a story and a dream,<br>
+                there's a little world waiting for you.
+            </p>
+
+            <button id="play-button" class="explore-button">
+                <span>Let's Explore</span>
+                <span class="button-star">✧</span>
+            </button>
+
+            <p class="welcome-footer">
+                made with a little bit of magic ♡
+            </p>
+
+        </div>
+    </section>
+
+
+    <!-- GAME WORLD -->
+    <main id="game-container"></main>
+
+
+    <!-- GAME INTERFACE -->
+    <div class="game-ui">
+
+        <div class="top-bar">
+
+            <div class="brand">
+                <span>✿</span> A LITTLE TASTE OF HAPPINESS
+            </div>
+
+            <div class="top-actions">
+                <button id="map-button" class="ui-button">🗺️ Map</button>
+
+                <button id="basket-button" class="ui-button">
+                    🧺 Basket <span id="basket-count">0</span>
+                </button>
+
+                <button id="music-button" class="ui-button">
+                    ♫ Music
+                </button>
+            </div>
+
+        </div>
+
+
+        <div id="loading" class="loading-message">
+            Preparing your little world...
+        </div>
+
+
+        <!-- DESTINATION JOURNAL -->
+        <section class="destination-menu">
+
+            <div class="menu-heading">
+
+                <span class="menu-eyebrow">
+                    YOUR LITTLE JOURNEY
+                </span>
+
+                <h2>Where shall we go? <span>✧</span></h2>
+
+                <p>
+                    Six little corners of the world,
+                    each with something delicious.
+                </p>
+
+            </div>
+
+            <div id="destination-list"></div>
+
+
+            <!-- LITTLE EXTRAS -->
+            <div class="extra-menu">
+
+                <p class="menu-eyebrow">LITTLE EXTRAS</p>
+
+                <button class="extra-menu-item" id="extra-map">
+                    🗺️ <span>Explore the Map</span> <span>✧</span>
+                </button>
+
+                <button class="extra-menu-item" id="extra-basket">
+                    🧺 <span>My Food Basket</span> <span>✧</span>
+                </button>
+
+                <button class="extra-menu-item" id="extra-sweets">
+                    🍰 <span>Something Sweet</span> <span>✧</span>
+                </button>
+
+                <button class="extra-menu-item" id="extra-music">
+                    🎵 <span>Music Corner</span> <span>✧</span>
+                </button>
+
+                <button class="extra-menu-item" id="extra-letter">
+                    💌 <span>A Little Surprise</span> <span>🔒</span>
+                </button>
+
+            </div>
+
+        </section>
+
+    </div>
+
+
+    <!-- FOOD SHOP MODAL -->
+    <div id="food-modal" class="modal hidden">
+
+        <div class="modal-card">
+            <button class="close" data-close="food-modal">✕</button>
+            <div id="food-content"></div>
+        </div>
+
+    </div>
+
+
+    <!-- MAP MODAL -->
+    <div id="map-modal" class="modal hidden">
+
+        <div class="modal-card">
+            <button class="close" data-close="map-modal">✕</button>
+            <div id="map-content"></div>
+        </div>
+
+    </div>
+
+
+    <!-- BASKET MODAL -->
+    <div id="basket-modal" class="modal hidden">
+
+        <div class="modal-card">
+            <button class="close" data-close="basket-modal">✕</button>
+            <div id="basket-content"></div>
+        </div>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script type="module" src="js/main.js"></script>
+
+</body>
+</html>
